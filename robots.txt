@@ -1,0 +1,3 @@
+# Draft: keep everything out of search engines until the site goes live.
+User-agent: *
+Disallow: /
